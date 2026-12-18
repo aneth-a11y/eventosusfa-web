@@ -1,0 +1,133 @@
+
+/* Estilos generales */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f0ff;
+    color: #333333;
+    line-height: 1.6;
+}
+
+/* Encabezado */
+header {
+    background-color: #6c3cb5;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header p {
+    font-size: 26px;
+    font-weight: bold;
+    margin: 0;
+}
+
+/* Navegación */
+nav {
+    background-color: #4c2787;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 10px;
+}
+
+nav a:hover {
+    color: #e2c8ff;
+    text-decoration: underline;
+}
+
+/* Contenido principal */
+main {
+    width: 90%;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+h1 {
+    color: #6c3cb5;
+    text-align: center;
+}
+
+h2 {
+    color: #8453c5;
+}
+
+/* Secciones y artículos */
+section {
+    margin-top: 25px;
+}
+
+article {
+    background-color: white;
+    padding: 25px;
+    margin: 20px 0;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(80, 40, 120, 0.12);
+}
+
+article h3 {
+    color: #6c3cb5;
+}
+
+/* Enlaces dentro de las fichas */
+article a {
+    display: inline-block;
+    background-color: #6c3cb5;
+    color: white;
+    padding: 10px 16px;
+    border-radius: 8px;
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+article a:hover {
+    background-color: #4c2787;
+}
+
+/* Datos de la ficha */
+dl {
+    margin-top: 20px;
+}
+
+dt {
+    font-weight: bold;
+    color: #6c3cb5;
+    margin-top: 15px;
+}
+
+dd {
+    margin-left: 15px;
+}
+
+/* Pie de página */
+footer {
+    background-color: #4c2787;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+/* Adaptación para pantallas pequeñas */
+@media (max-width: 600px) {
+    main {
+        width: 95%;
+    }
+
+    article {
+        padding: 18px;
+    }
+
+    header p {
+        font-size: 22px;
+    }
+}
